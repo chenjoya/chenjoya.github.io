@@ -74,6 +74,21 @@ export const publications: Publication[] = [
     lead: true,
   },
   {
+    id: 'seed2.2',
+    title: 'Seed2.2: Doubao-Seed-2.2-Turbo',
+    url: 'https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo?lang=zh',
+    authors: 'ByteDance Seed',
+    note: { en: 'Contributed to the visual coding capability.', zh: '参与其中 visual coding 能力的研发。' },
+    venue: 'API Docs',
+    year: 2026,
+    img: 'seed2.2.jpg',
+    links: [
+      { label: 'API Docs', url: 'https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo?lang=zh' },
+      { label: 'API', url: 'https://ark.volcengine.com/region:cn-beijing/model/detail?name=doubao-seed-2-2-turbo' },
+    ],
+    seed: true,
+  },
+  {
     id: 'seedrealtime',
     title: 'SeedRealtime: An Audio-Visual Full-Duplex LLM',
     url: 'https://seed.bytedance.com/en/SeedRealtime',
@@ -333,8 +348,11 @@ export const selected = ['streamttt', 'seed-models', 'livecc', 'videollm-online'
 
 export const seedModels = {
   title: { en: 'ByteDance Seed models', zh: '字节跳动 Seed 系列模型' } as Text,
-  members: 'Seed1.5-VL · Seed1.8 · Seed2.0 · Seed2.1 · SeedRealtime',
-  note: { en: 'Contributed to the streaming capability across releases.', zh: '参与历代模型中流式能力的研发。' } as Text,
+  members: 'Seed1.5-VL · Seed1.8 · Seed2.0 · Seed2.1 · SeedRealtime · Seed2.2',
+  note: {
+    en: 'Contributed to streaming capabilities (through Seed2.1 & SeedRealtime) and visual coding (Seed2.2).',
+    zh: '参与流式能力（至 Seed2.1、SeedRealtime）与 visual coding 能力（Seed2.2）的研发。',
+  } as Text,
   years: '2025–26',
   img: 'seed2.1.jpg',
 };
