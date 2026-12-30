@@ -970,7 +970,7 @@ section {
   transition: transform 0.24s var(--ease), height 0.24s var(--ease), opacity 0.2s ease;
 }
 
-.list > li {
+.list > li:not(.glide) {
   position: relative;
 }
 
